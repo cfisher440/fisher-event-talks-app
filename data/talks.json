@@ -1,0 +1,44 @@
+[
+  {
+    "title": "Architecting Scalable Microservices with Node.js",
+    "speakers": ["Sarah Chen"],
+    "categories": ["Backend", "Architecture", "Node.js"],
+    "duration": 60,
+    "description": "Learn the best practices for building robust and scalable microservices architectures using Node.js and modern cloud patterns."
+  },
+  {
+    "title": "The Future of Frontend: React Server Components",
+    "speakers": ["Mark Thompson", "Elena Rodriguez"],
+    "categories": ["Frontend", "React"],
+    "duration": 60,
+    "description": "Deep dive into React Server Components and how they are changing the way we think about data fetching and rendering in web applications."
+  },
+  {
+    "title": "Demystifying Artificial Intelligence for Web Developers",
+    "speakers": ["Dr. James Wilson"],
+    "categories": ["AI", "Web"],
+    "duration": 60,
+    "description": "An accessible introduction to integrating AI and Machine Learning models directly into your web applications using TensorFlow.js."
+  },
+  {
+    "title": "Securing Your Cloud Native Infrastructure",
+    "speakers": ["Alex Rivera"],
+    "categories": ["Security", "Cloud", "DevOps"],
+    "duration": 60,
+    "description": "Explore essential security strategies for modern cloud-native environments, from container security to automated compliance."
+  },
+  {
+    "title": "Mastering CSS Grid and Flexbox for Modern Layouts",
+    "speakers": ["Lisa Wang"],
+    "categories": ["CSS", "Frontend", "Design"],
+    "duration": 60,
+    "description": "Go beyond the basics and learn how to create complex, responsive, and accessible layouts with ease using modern CSS techniques."
+  },
+  {
+    "title": "Building High-Performance APIs with GraphQL",
+    "speakers": ["David Miller", "Sophie Laurent"],
+    "categories": ["GraphQL", "API", "Backend"],
+    "duration": 60,
+    "description": "Discover how GraphQL can help you build more efficient and flexible APIs that provide exactly the data your clients need."
+  }
+]
